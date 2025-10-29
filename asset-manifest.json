@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/jamie-weather-app/static/css/main.863d7e42.css",
+    "main.js": "/jamie-weather-app/static/js/main.8c0ce5b0.js",
+    "static/js/453.f901ed9d.chunk.js": "/jamie-weather-app/static/js/453.f901ed9d.chunk.js",
+    "index.html": "/jamie-weather-app/index.html",
+    "main.863d7e42.css.map": "/jamie-weather-app/static/css/main.863d7e42.css.map",
+    "main.8c0ce5b0.js.map": "/jamie-weather-app/static/js/main.8c0ce5b0.js.map",
+    "453.f901ed9d.chunk.js.map": "/jamie-weather-app/static/js/453.f901ed9d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.863d7e42.css",
+    "static/js/main.8c0ce5b0.js"
+  ]
+}
